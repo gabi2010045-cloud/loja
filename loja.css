@@ -1,0 +1,30 @@
+style.css
+body {
+  font-family: sans-serif;
+  background-color: #f5f5dc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  background-color: #fff8e1;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+input, button {
+  display: block; /* Coloca um abaixo do outro */
+  width: 100%; /* ocupa toda a largura*/
+  margin: 0.5rem 0; /* espaçamento dos elementos */
+  padding: 0.7rem; /* espaçamento interno */
+}
+button {
+  background-color: #25f9c4; /* a cor de fundo */
+  color: white;
+  border: none;
+  cursor: pointer; /* Mostra o cursor de clique ao passar o mouse */
+}
+
+

@@ -1,0 +1,37 @@
+style.css
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #faf6ff;
+}
+header {
+  background-color: #7b2cbf;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+nav a {
+  margin: 0 1rem;
+  color: #fff;
+  text-decoration: none;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+.card {
+  background-color: #e8defc;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+}
+footer {
+  background-color: #5a189a;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+
